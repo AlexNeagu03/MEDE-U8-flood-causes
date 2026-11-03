@@ -1,0 +1,182 @@
+{
+  "version": "2.0",
+  "generated_utc": "2026-11-03 18:33 UTC",
+  "demo": false,
+  "events_source": "CSV local: data\\processed\\joined_event_daily.csv",
+  "params": {
+    "end_offset": 0,
+    "windows_days": [
+      1,
+      3,
+      7,
+      30
+    ],
+    "max_events": null,
+    "hourly_vars": {
+      "precipitation": "era5_seamless",
+      "snowfall": "era5_seamless",
+      "temperature_2m": "era5_land",
+      "soil_moisture_0_to_7cm": "era5_land",
+      "snow_depth": "era5_land"
+    },
+    "demo": false
+  },
+  "n_events_input": 20,
+  "n_in_X": 20,
+  "pct_in_X": 100.0,
+  "status_counts": {
+    "ok": 20
+  },
+  "n_features": 14,
+  "features_kept": [
+    "lat",
+    "lon",
+    "season_sin",
+    "season_cos",
+    "precip_1d_mm",
+    "precip_3d_mm",
+    "precip_7d_mm",
+    "precip_30d_mm",
+    "t2m_mean_7d_c",
+    "soil_moisture_antecedent",
+    "soil_moisture_30d_mean",
+    "snowfall_30d_cm",
+    "snow_depth_antecedent_m",
+    "snow_depth_drop_7d_m"
+  ],
+  "features_dropped_missing": [],
+  "n_S1": 4,
+  "n_S2": 10,
+  "date_min": "2024-05-14",
+  "date_max": "2024-12-30",
+  "grid_distance": {
+    "era5_land": {
+      "mediana_km": 3.494026544106209,
+      "max_km": 5.802267076264151
+    },
+    "era5_seamless": {
+      "mediana_km": 3.494026544106209,
+      "max_km": 5.802267076264151
+    }
+  },
+  "units": {
+    "precipitation": "mm",
+    "snowfall": "cm",
+    "temperature_2m": "°C",
+    "soil_moisture_0_to_7cm": "m³/m³",
+    "snow_depth": "m"
+  },
+  "models_used": {
+    "precipitation": {
+      "era5_seamless": 20
+    },
+    "snowfall": {
+      "era5_seamless": 20
+    },
+    "temperature_2m": {
+      "era5_land": 20
+    },
+    "soil_moisture_0_to_7cm": {
+      "era5_land": 20
+    },
+    "snow_depth": {
+      "era5_land": 20
+    }
+  },
+  "hourly_nulls": {
+    "precipitation": 0,
+    "snowfall": 0,
+    "temperature_2m": 0,
+    "soil_moisture_0_to_7cm": 0,
+    "snow_depth": 0
+  },
+  "n_hourly_values": 14880,
+  "constant_features": [],
+  "pct_zero": {
+    "lat": 0.0,
+    "lon": 0.0,
+    "season_sin": 0.0,
+    "season_cos": 0.0,
+    "precip_1d_mm": 15.0,
+    "precip_3d_mm": 5.0,
+    "precip_7d_mm": 0.0,
+    "precip_30d_mm": 0.0,
+    "t2m_mean_7d_c": 0.0,
+    "soil_moisture_antecedent": 0.0,
+    "soil_moisture_30d_mean": 0.0,
+    "snowfall_30d_cm": 85.0,
+    "snow_depth_antecedent_m": 95.0,
+    "snow_depth_drop_7d_m": 90.0
+  },
+  "top_cross_source_pair": [
+    "lat",
+    "soil_moisture_antecedent",
+    -0.5849624060150376
+  ],
+  "cross_pairs_abs_ge_0_5": 4,
+  "pca_ratio": [
+    0.4208585370282782,
+    0.26345764871053445,
+    0.16216574376723367
+  ],
+  "errors_sample": [],
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "scaler": {
+    "log1p": [
+      "precip_1d_mm",
+      "precip_3d_mm",
+      "precip_7d_mm",
+      "precip_30d_mm",
+      "snowfall_30d_cm"
+    ],
+    "mean": {
+      "lat": 49.3093735,
+      "lon": 13.384084099999999,
+      "season_sin": -0.5891552174600377,
+      "season_cos": -0.14655132906788457,
+      "precip_1d_mm": 2.7066822917735114,
+      "precip_3d_mm": 3.4256789854467575,
+      "precip_7d_mm": 3.944903617019203,
+      "precip_30d_mm": 4.837829868692889,
+      "t2m_mean_7d_c": 14.910386904761902,
+      "soil_moisture_antecedent": 0.36669583333333333,
+      "soil_moisture_30d_mean": 0.2964063888888889,
+      "snowfall_30d_cm": 0.2985067022953342,
+      "snow_depth_antecedent_m": 0.0037708333333333352,
+      "snow_depth_drop_7d_m": 0.01445833333333334
+    },
+    "std": {
+      "lat": 6.037049250761058,
+      "lon": 7.2063188811073084,
+      "season_sin": 0.6547975000856538,
+      "season_cos": 0.4501767114918655,
+      "precip_1d_mm": 1.3961686932566326,
+      "precip_3d_mm": 1.3366510165838774,
+      "precip_7d_mm": 1.037536300923357,
+      "precip_30d_mm": 0.5219441995833808,
+      "t2m_mean_7d_c": 4.381268066051527,
+      "soil_moisture_antecedent": 0.07282394235319258,
+      "soil_moisture_30d_mean": 0.07510037434741529,
+      "snowfall_30d_cm": 0.8886746898612449,
+      "snow_depth_antecedent_m": 0.01643668143293463,
+      "snow_depth_drop_7d_m": 0.05576552163100225
+    },
+    "constant_features": [],
+    "fit_on": "toate rândurile din X (fără split la CP2)",
+    "n_rows": 20
+  },
+  "figures": [
+    "fig_distributions.png",
+    "fig_corr_all.png",
+    "fig_corr_cross_source.png",
+    "fig_pca.png",
+    "fig_alignment_example.png"
+  ],
+  "cache_files": 40,
+  "cache_sha256": "be7346306ef9d34aaee302662174a8b9e9fe110d63a92e1e71c3f6a294635752"
+}

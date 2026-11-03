@@ -1,0 +1,15 @@
+feature,grup,sursa,variabila_API,unitate,definitie,transformare
+lat,S1,Copernicus EMS,centroid,grade,latitudinea centroidului activării,standardizare
+lon,S1,Copernicus EMS,centroid,grade,longitudinea centroidului activării,standardizare
+season_sin,S1,Copernicus EMS,eventTime,–,"sin(2π·zi_din_an/365,25), ziua evenimentului",standardizare
+season_cos,S1,Copernicus EMS,eventTime,–,"cos(2π·zi_din_an/365,25), ziua evenimentului",standardizare
+precip_1d_mm,S2,ERA5 (seamless),precipitation,mm,precipitație cumulată în ziua evenimentului (fereastră de 1 zi),log1p + standardizare
+precip_3d_mm,S2,ERA5 (seamless),precipitation,mm,precipitație cumulată în ultimele 3 zile,log1p + standardizare
+precip_7d_mm,S2,ERA5 (seamless),precipitation,mm,precipitație cumulată în ultimele 7 zile,log1p + standardizare
+precip_30d_mm,S2,ERA5 (seamless),precipitation,mm,precipitație cumulată în ultimele 30 de zile,log1p + standardizare
+t2m_mean_7d_c,S2,ERA5-Land,temperature_2m,°C,"temperatura medie a aerului (2 m), ultimele 7 zile",standardizare
+soil_moisture_antecedent,S2,ERA5-Land,soil_moisture_0_to_7cm,m³/m³,"umiditatea solului 0–7 cm, media zilei dinaintea evenimentului",standardizare
+soil_moisture_30d_mean,S2,ERA5-Land,soil_moisture_0_to_7cm,m³/m³,"umiditatea medie a solului 0–7 cm, ultimele 30 de zile",standardizare
+snowfall_30d_cm,S2,ERA5 (seamless),snowfall,cm,ninsoare cumulată în ultimele 30 de zile,log1p + standardizare
+snow_depth_antecedent_m,S2,ERA5-Land,snow_depth,m,"adâncimea zăpezii, media zilei dinaintea evenimentului",standardizare
+snow_depth_drop_7d_m,S2,ERA5-Land,snow_depth,m,"PROXY de topire: max(0, adâncime[zi−8] − adâncime[zi−1]); include și tasarea/sublimarea",standardizare

@@ -1,0 +1,44 @@
+{
+  "log1p": [
+    "precip_1d_mm",
+    "precip_3d_mm",
+    "precip_7d_mm",
+    "precip_30d_mm",
+    "snowfall_30d_cm"
+  ],
+  "mean": {
+    "lat": 49.3093735,
+    "lon": 13.384084099999999,
+    "season_sin": -0.5891552174600377,
+    "season_cos": -0.14655132906788457,
+    "precip_1d_mm": 2.7066822917735114,
+    "precip_3d_mm": 3.4256789854467575,
+    "precip_7d_mm": 3.944903617019203,
+    "precip_30d_mm": 4.837829868692889,
+    "t2m_mean_7d_c": 14.910386904761902,
+    "soil_moisture_antecedent": 0.36669583333333333,
+    "soil_moisture_30d_mean": 0.2964063888888889,
+    "snowfall_30d_cm": 0.2985067022953342,
+    "snow_depth_antecedent_m": 0.0037708333333333352,
+    "snow_depth_drop_7d_m": 0.01445833333333334
+  },
+  "std": {
+    "lat": 6.037049250761058,
+    "lon": 7.2063188811073084,
+    "season_sin": 0.6547975000856538,
+    "season_cos": 0.4501767114918655,
+    "precip_1d_mm": 1.3961686932566326,
+    "precip_3d_mm": 1.3366510165838774,
+    "precip_7d_mm": 1.037536300923357,
+    "precip_30d_mm": 0.5219441995833808,
+    "t2m_mean_7d_c": 4.381268066051527,
+    "soil_moisture_antecedent": 0.07282394235319258,
+    "soil_moisture_30d_mean": 0.07510037434741529,
+    "snowfall_30d_cm": 0.8886746898612449,
+    "snow_depth_antecedent_m": 0.01643668143293463,
+    "snow_depth_drop_7d_m": 0.05576552163100225
+  },
+  "constant_features": [],
+  "fit_on": "toate rândurile din X (fără split la CP2)",
+  "n_rows": 20
+}
