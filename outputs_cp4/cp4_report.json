@@ -1,0 +1,217 @@
+{
+  "version": "1.0",
+  "generated_utc": "2026-12-01 14:02 UTC",
+  "events_source": "Arhiva completă EMS activations/api/activations (2012-01-01 -> 2026-12-01)",
+  "params": {
+    "kmax": 6,
+    "nsims": 200,
+    "nboot": 200,
+    "seed": 42,
+    "end_offset": 0,
+    "since": "2012-01-01",
+    "until": "2026-12-01",
+    "demo": false
+  },
+  "n_events_input": 212,
+  "n_in_X": 211,
+  "views": {
+    "S1": {
+      "view": "S1",
+      "d": 4,
+      "n_comp": 3,
+      "var_explained": 0.8513632555195978,
+      "k": 4,
+      "silhouette": 0.3641715706751295,
+      "noise_p95": 0.28001721543589964,
+      "p": 0.004975124378109453,
+      "ari_mean": 0.779497600033692,
+      "ari_ci": [
+        0.5288849056913381,
+        0.9641619127202409
+      ],
+      "jaccard_min": 0.6038370566955283,
+      "structure": "da",
+      "sizes": {
+        "0": 79,
+        "1": 29,
+        "2": 53,
+        "3": 50
+      }
+    },
+    "S2": {
+      "view": "S2",
+      "d": 10,
+      "n_comp": 4,
+      "var_explained": 0.8190839861806,
+      "k": 2,
+      "silhouette": 0.3738574762747614,
+      "noise_p95": 0.26931990164152325,
+      "p": 0.004975124378109453,
+      "ari_mean": 0.6461893739176567,
+      "ari_ci": [
+        0.02979797682990429,
+        0.9802979102645768
+      ],
+      "jaccard_min": 0.6996303256452278,
+      "structure": "da",
+      "sizes": {
+        "0": 152,
+        "1": 59
+      }
+    },
+    "Combinat": {
+      "view": "Combinat",
+      "d": 14,
+      "n_comp": 6,
+      "var_explained": 0.8212416659553985,
+      "k": 2,
+      "silhouette": 0.29294246289138604,
+      "noise_p95": 0.21276700138587962,
+      "p": 0.004975124378109453,
+      "ari_mean": 0.49989649116066437,
+      "ari_ci": [
+        0.050425380758327656,
+        0.9598779409115913
+      ],
+      "jaccard_min": 0.5655748761369963,
+      "structure": "nu",
+      "sizes": {
+        "0": 52,
+        "1": 159
+      }
+    },
+    "Comb. echilibrat": {
+      "view": "Comb. echilibrat",
+      "d": 14,
+      "n_comp": 6,
+      "var_explained": 0.8577975179505796,
+      "k": 5,
+      "silhouette": 0.22229087364460579,
+      "noise_p95": 0.1893932539365098,
+      "p": 0.004975124378109453,
+      "ari_mean": 0.5963524406192531,
+      "ari_ci": [
+        0.41826063198963015,
+        0.9080345346409124
+      ],
+      "jaccard_min": 0.5110201712574737,
+      "structure": "nu",
+      "sizes": {
+        "0": 60,
+        "1": 51,
+        "2": 29,
+        "3": 19,
+        "4": 52
+      }
+    }
+  },
+  "views_order": [
+    "S1",
+    "S2",
+    "Combinat",
+    "Comb. echilibrat"
+  ],
+  "cross_silhouette_of_combinat_partition": {
+    "S1": 0.08223931571261105,
+    "S2": 0.38464008214982637,
+    "Combinat": 0.29294246289138604,
+    "Comb. echilibrat": 0.23066106560805166
+  },
+  "ari_between_views": {
+    "S1–S2": 0.006840691871358741,
+    "S1–Combinat": 0.043382080479830123,
+    "S2–Combinat": 0.6539714913552727
+  },
+  "anomalies": [
+    {
+      "event_id": "EMSR283",
+      "country": "Norway"
+    },
+    {
+      "event_id": "EMSR284",
+      "country": "Finland; Sweden"
+    },
+    {
+      "event_id": "EMSR414",
+      "country": "Austria"
+    },
+    {
+      "event_id": "EMSR441",
+      "country": "Finland"
+    },
+    {
+      "event_id": "EMSR442",
+      "country": "Norway"
+    },
+    {
+      "event_id": "EMSR511",
+      "country": "Finland"
+    },
+    {
+      "event_id": "EMSR557",
+      "country": "Norway"
+    },
+    {
+      "event_id": "EMSR725",
+      "country": "Sweden"
+    }
+  ],
+  "ablation": [
+    {
+      "grup_eliminat": "context (S1)",
+      "d": 10,
+      "silhouette": 0.3738574762747614,
+      "delta_vs_complet": 0.08091501338337537
+    },
+    {
+      "grup_eliminat": "umiditate sol",
+      "d": 12,
+      "silhouette": 0.31708646411513214,
+      "delta_vs_complet": 0.024144001223746103
+    },
+    {
+      "grup_eliminat": "(complet)",
+      "d": 14,
+      "silhouette": 0.29294246289138604,
+      "delta_vs_complet": 0.0
+    },
+    {
+      "grup_eliminat": "ploaie",
+      "d": 10,
+      "silhouette": 0.2902399851080273,
+      "delta_vs_complet": -0.0027024777833587477
+    },
+    {
+      "grup_eliminat": "temperatură",
+      "d": 13,
+      "silhouette": 0.28171497688341973,
+      "delta_vs_complet": -0.011227486007966303
+    },
+    {
+      "grup_eliminat": "zăpadă",
+      "d": 11,
+      "silhouette": 0.2809386347383685,
+      "delta_vs_complet": -0.012003828153017537
+    }
+  ],
+  "thresholds": {
+    "p_max": 0.05,
+    "ari_min": 0.6,
+    "jaccard_min": 0.6
+  },
+  "environment": {
+    "python": "3.12.10",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "snow_near_constant": [
+    "snow_depth_antecedent_m",
+    "snow_depth_drop_7d_m"
+  ],
+  "figures": [
+    "fig_clusters_views.png",
+    "fig_null_bootstrap.png",
+    "fig_ablation.png"
+  ]
+}
